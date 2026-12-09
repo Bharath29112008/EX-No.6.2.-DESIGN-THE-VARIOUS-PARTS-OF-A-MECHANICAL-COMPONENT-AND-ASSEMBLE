@@ -1,5 +1,5 @@
 # EX No.6.2.DESIGN THE VARIOUS PARTS OF A MECHANICAL COMPONENT AND ASSEMBLE
-## DATE:
+## DATE:23/11/2026
 
 ## AIM: 
 To Design the various parts of a mechanical component and assemble it using a bottom-up approach then convert it into the orthographic view
@@ -24,30 +24,42 @@ The inserted elements update with changes to the original design
 Select the objects to modify then specify the distance or angle. Use set pivot to reposition the manipulator
 
 ## PROCEDURE:
-### STEP 1: 
- Identifying the given model.
+1. First, open the Autodesk Fusion 360 software and create a new design. 
+2. Select the required plane and start a 2D sketch to draw the rectangular shape of the chair 
+seat.
+<img width="718" height="420" alt="image" src="https://github.com/user-attachments/assets/5bdf42ba-abd3-4cf7-9289-1dc03391a25e" />
 
-### STEP 2: Importing the components.
-Firstly, we import all the necessary parts into the assembly project. Here, we use Finger, gear linkage, Secondary Linkage, Base. For, Importing the components into the project, we use the insert derive option in the Insert>Insert Derive.
+3. Draw the seat with a length of 35 mm and provide the required thickness of 6 mm. 
+4. Use the Extrude command to give thickness to the seat and create a 3D rectangular 
+body.
+<img width="761" height="797" alt="image" src="https://github.com/user-attachments/assets/067fbd01-5543-4da7-b387-11af0479d9e8" />
 
-### STEP 3: 
-We place the base model onto the X-Y plane.
+5. Create four rectangular legs below the seat using the sketch and extrude commands. 
+Give each leg a suitable height of 40 mm.
+<img width="745" height="568" alt="image" src="https://github.com/user-attachments/assets/4add731a-79f9-419e-b927-c13278948069" />
 
-### STEP 4: Aligning the components
-Then we align the imported, Gear linkage model, in its respective slot of the base.
-For aligning the component onto the base, we use the align option, available in Modify>Align.
-For aligning the component onto the base, we first select the “from” coordinates then we select the “To” coordinates in the given base model. At first, the model might not align properly, so, we use the flip option to bring the component to the desired position.
+6. Draw two vertical rectangular supports at the backside of the seat to form the chair 
+backrest. Give the back supports a height of 56 mm. 
+7. Create two horizontal rectangular bars between the back supports using the sketch and 
+extrude commands.
+<img width="753" height="812" alt="image" src="https://github.com/user-attachments/assets/20fea61d-9d58-4a09-a062-7ccaafd3db02" />
 
-### STEP 5: 
-We follow the same steps for aligning the components onto their respective      slots on the base component.
+8. Adjust the horizontal bars with the given dimensions of 12 mm, 16 mm and 20 mm as 
+shown in the drawing.
+<img width="375" height="620" alt="image" src="https://github.com/user-attachments/assets/267139b1-f0e0-4bd4-ad97-a67f4c01f20e" />
 
-### Note: 
-If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
+9. Use the required modelling tools to join and position all the parts properly to form a 
+complete chair. 
+10. Finally, check the dimensions, apply the required appearance and save the completed 
+3D chair model.
+<img width="620" height="349" alt="image" src="https://github.com/user-attachments/assets/22a18f66-9837-4a2c-b3a0-1c2bd2bdf649" />
 
-## INPUT: 
-![image](https://user-images.githubusercontent.com/113594316/199641859-1ebade5e-7bb4-4047-aa4b-89ae1d934ba0.png)
+
 
 ## OUTPUT:
+
+<img width="615" height="439" alt="image" src="https://github.com/user-attachments/assets/6d0d37d5-6394-4fea-b015-064a4eacd877" />
+
 
 ## RESULT:
 Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
